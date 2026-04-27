@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Modern wireless headphones in sleek midnight blue",
+      "imageUrl": "https://picsum.photos/seed/123/600/400",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "2",
+      "description": "Ergonomic workspace laptop setup on white desk",
+      "imageUrl": "https://picsum.photos/seed/456/600/400",
+      "imageHint": "laptop workspace"
+    },
+    {
+      "id": "3",
+      "description": "Compact digital camera with vintage leather strap",
+      "imageUrl": "https://picsum.photos/seed/789/600/400",
+      "imageHint": "digital camera"
+    },
+    {
+      "id": "4",
+      "description": "Premium smartwatch with minimalist interface",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "smart watch"
+    },
+    {
+      "id": "5",
+      "description": "Sleek mechanical keyboard with RGB backlighting",
+      "imageUrl": "https://picsum.photos/seed/202/600/400",
+      "imageHint": "mechanical keyboard"
+    },
+    {
+      "id": "6",
+      "description": "High-fidelity portable bluetooth speaker",
+      "imageUrl": "https://picsum.photos/seed/303/600/400",
+      "imageHint": "bluetooth speaker"
+    }
+  ]
+}
